@@ -1,0 +1,21 @@
+name: cd4mt-a800
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - numpy
+  - scipy
+  - soundfile
+  - matplotlib
+  - pytorch-lightning=2.5
+  - pip:
+      - torch==2.7.1
+      - torchvision==0.22.1
+      - torchaudio==2.7.1
+      - omegaconf==2.3.0
+      - librosa
+      - flash_attn==2.8.1
+      - swanlab==0.3.20
+      - ipykernel==6.30.1
+      - jupyter==1.1.1

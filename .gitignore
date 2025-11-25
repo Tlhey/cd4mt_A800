@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+*.pyo
+
+# Checkpoints and large artifacts
+checkpoints/
+*.ckpt
+*.pth
+*.pt
+
+# music2latent local weights
+src/music2latent/music2latent/models/music2latent.pt
+
+# Editors / tools
+.DS_Store
+.vscode/
+.idea/
+.micromamba/
+.tools/
+
